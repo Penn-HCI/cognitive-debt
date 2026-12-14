@@ -1,0 +1,17 @@
+title: "Tools for Paying Down Cognitive Debt in Agentic Software Development"
+# Must match the repo name: the site is served at https://www.pennhci.com/<repo-name>/
+baseurl: "/cognitive-debt"
+url: "https://www.pennhci.com"
+markdown: kramdown
+# Don't take page titles from headings: index.md's heading is "{{ site.title }}",
+# which the plugin copies before it is filled in. Pages fall back to site.title.
+titles_from_headings:
+  enabled: false
+
+# Local-preview files; not part of the site
+exclude:
+  - serve.sh
+  - Gemfile
+  - Gemfile.lock
+  - vendor/
+  - .bundle/

@@ -1,0 +1,8 @@
+source "https://rubygems.org"
+
+# Same versions GitHub Pages uses to build the site
+gem "github-pages", group: :jekyll_plugins
+# Needed by `jekyll serve` on Ruby 3+
+gem "webrick"
+# Match the uri version built into Ruby 3.0 (avoids a gem activation conflict)
+gem "uri", "0.10.1"

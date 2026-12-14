@@ -1,0 +1,32 @@
+/* Styles from https://www.pennhci.com/human-agent-systems-for-science/ */
+:root {
+  --denim: #4a72b7;
+  --navy: #1c2b56;
+  --text: #484848;
+  --light-gray: #e5e7eb;
+}
+
+body {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 0 1rem 6rem;
+  font-family: Roboto, sans-serif;
+  line-height: 1.6;
+  color: var(--text);
+}
+
+h1, h3 { color: var(--denim); }
+h2 { color: var(--navy); margin-top: 1.5em; }
+
+/* Each week starts with an h3: extra space between weeks, but not before the first */
+h3 { margin-top: 2em; margin-bottom: 0.85em; }
+h2 + h3 { margin-top: 1em; }
+
+/* Tighter text: ~1 line below h4s, ~half a line between paragraphs and lists */
+h4 { margin-bottom: 1em; font-weight: 500; }
+h3 + h4 { margin-top: 0; }
+p, ul { margin-top: 0.5em; margin-bottom: 0.5em; }
+
+a { color: var(--denim); }
+
+pre { padding: 1rem; overflow-x: auto; background: #f3f4f6; }
