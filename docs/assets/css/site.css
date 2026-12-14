@@ -16,6 +16,8 @@ body {
 }
 
 h1, h3 { color: var(--denim); }
+/* Sized so the course title fits on one line at full page width */
+h1 { font-size: 1.6rem; margin-top: 1.25em; margin-bottom: 0.5em; }
 h2 { color: var(--navy); margin-top: 1.5em; }
 
 /* Each week starts with an h3: extra space between weeks, but not before the first */
