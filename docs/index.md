@@ -4,17 +4,17 @@ layout: default
 
 # {{ site.title }}
 
-If you're following the news, it sounds like software systems everywhere are falling apart. One of the culprits named is cognitive debt, where developers purportedly lose the knowledge they need to maintain their systems. In this graduate seminar, we catch up on the problem of cognitive debt and — as computer science tool builders — ask if tooling can play a role in bringing about a better situation. We start by reading recent empirical studies and developer reflections to understand if there's substance behind the idea of cognitive debt. Then, we explore ideas for tools that (1) help developers build up mental models of software systems (2) make sense of programs through tests and specs (3) help us develop programming languages better suited to current patterns of human-AI software co-construction.
+A huge portion of software in industry is now written by agents. This has led to concerns that software teams are losing the knowledge they need to maintain that software. Are they justified? And if so, what should we do about it? In this graduate seminar, we confront these questions. We read recent empirical studies and developer reflections to understand arguments that software projects are accruing "cognitive debt." Then, as computer science tool builders, we explore how human-agent tooling could be designed to help people stay cognitively engaged. In particular, we explore how tools could help developers (1) build mental models of their software (2) make sense of programs with tests and specs (3) optimize programming language understandability.
 
-The course will meet twice a week and in-class activites will alternate between instructor lectures and group discussions of readings. There will be mandatory take-home exercises throughout the course to help everyone develop an intuition for the problems we're trying to solve, and an individual final project. This is a human-computer interaction (HCI)-flavored class — be ready to talk, think, read, and do projects where people, processes, and tool design are at the center.
+We will meet twice a week. Each week starts with an instructor lecture and ends with group discussion of readings. You will do take-home exercises before lecture to develop intuition for the problems and solutions we talk about in class. You will also do an individual final project. This course adopts a human-computer interaction (HCI) frame, so be ready to have discussions, read articles, and pursue projects where people, processes, and tools are at the center.
 
 **Audience**: Advanced students in CIS with experience in software engineering and an appetite for human factors research.
 
-**Prerequisites**: Experience developing or contributing to substantial software systems. For most students this will mean having work experience or having taken advanced project-based coursework like CIS 2500, 3500, 4521, and 4550. Students who lack this background but have a serious research interest in software development may still be considered.
+**Prerequisites**: Experience developing or contributing to substantial software projects. This could mean having work experience or taking advanced project-based coursework like CIS 2500, 3500, 4521, or 4550. Students who lack this background but have a serious research interest in software development may still be considered.
 
 Students must be ready to read research papers, form opinions, and discuss them in class.
 
-**Lab fees**: This class is "bring-your-own-agent." To do class exercises and the final project, you will need access to a coding agent. You should be able to do what you need for this course with a standard subscription, which should cost about $20/month. We see this as similar to the kind of fee you would pay in a lab course to make use of specialized lab equipment or in a course that requires a specific textbook. 
+**Lab fees**: This class is "bring-your-own-agent." To do class exercises and the final project, you will need access to a coding agent. You should be able to do what you need for this course with a standard subscription, which should cost about $20/month. This is akin to the kind of fee you would pay in a lab course to use specialized lab equipment or in a course that requires you to buy a textbook. 
 
 **Semester**: Spring 2027
 
